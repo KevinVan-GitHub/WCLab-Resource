@@ -1,0 +1,37 @@
+{
+  "name": "WCLab iOS Source",
+  "subtitle": "微信灰度实验开关",
+  "description": "WCLab 自动订阅源，从官方 GitHub Release 获取 IPA 更新。",
+  "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "apps": [
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "",
+      "localizedDescription": "",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:18Z",
+          "localizedDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.huami.wclab",
+      "title": "WCLab 2.0.5 - 16 Dec 2026",
+      "identifier": "WCLab-release-v2.0.5",
+      "caption": "WCLab 2.0.5 is available.",
+      "date": "2026-12-16T08:43:18Z",
+      "notify": true,
+      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
+    }
+  ]
+}
